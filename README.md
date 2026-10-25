@@ -67,7 +67,6 @@ Namal University, Mianwali
 | Qazi Muhammad Aoun Farooqi | NUM-BSCS-2024-64 | bscs24f64@namal.edu.pk |
 | Saad Nawaz | NUM-BSCS-2024-67 | bscs24f67@namal.edu.pk |
 
-
 ---
 
 ## Technology Stack
@@ -87,7 +86,7 @@ Namal University, Mianwali
 
 ## Development Methodology
 
-Agile Software Development Methodology
+Incremental Software Development Model (Iterative & Modular Delivery)
 
 ---
 
@@ -116,12 +115,19 @@ Agile Software Development Methodology
 ## Repository Structure
 
 ```text
-├── Milestone 1/
-├── Meeting Minutes/
-├── Requirements/
-├── System Design/
-├── UI-UX/
-├── Database/
-├── Source Code/
-├── Testing/
-└── Documentation/
+├── FlowCharts_Diagrams/
+│   ├── Architecture_Diagram.png
+│   ├── Gantt_Chart_1.png
+│   └── Gantt_Chart_02_(Incremantal).png
+├── Meeting_Minutes/
+│   ├── mints_ist_meeting_Requirements.pdf
+│   └── RP_Agreement.jpeg
+├── Meeting_Pictures/
+│   └── IMG_8074.jpeg
+├── Milestones/
+│   ├── Asim_Aoun_Saad_SE_MILESTONE_01_V_1.0.docx
+│   └── Asim_Aoun_Saad_SE_MILESTONE_01_V_2.0.docx
+├── Turnitin_Reports/
+│   └── Asim_Aoun_Saad_SE_MILESTONE_01_V_1.0.pdf
+└── README.md
+```
