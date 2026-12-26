@@ -1,0 +1,86 @@
+﻿SRS ID,SRS requirement title,Implementation module,Coverage note,Acceptance status
+FR-001,User Login,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
+FR-002,User Logout,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
+FR-003,Role-Based Access Control,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
+FR-004,Manage User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
+FR-005,Update User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
+FR-006,Activate or Deactivate User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
+FR-007,Register Product,Products & batches,"Product creation, unique IDs, search/details and updates.",Source implemented; acceptance pending
+FR-008,View Product Information,Products & batches,"Product creation, unique IDs, search/details and updates.",Source implemented; acceptance pending
+FR-009,Update Product Information,Products & batches,"Product creation, unique IDs, search/details and updates.",Source implemented; acceptance pending
+FR-010,Create Product Batch,Batch / Production,"Unique batch number, validated product, production details and raw material source.",Source implemented; acceptance pending
+FR-011,Record Production Details,Batch / Production,"Unique batch number, validated product, production details and raw material source.",Source implemented; acceptance pending
+FR-012,Record Raw Material Information,Batch / Production,"Unique batch number, validated product, production details and raw material source.",Source implemented; acceptance pending
+FR-013,Record Quality Control Results,Quality control,"Test result, measurements, dates, status and remarks recorded/retrieved.",Source implemented; acceptance pending
+FR-014,View Quality Control Information,Quality control,"Test result, measurements, dates, status and remarks recorded/retrieved.",Source implemented; acceptance pending
+FR-015,Generate Batch QR Code,QR generation,Generates QR containing registered batch identifier; device verification pending.,Source implemented; device / emulator test pending
+FR-016,Record Initial Stock,Inventory,Initial stock recorded once with positive quantity and transaction reference.,Source implemented; acceptance pending
+FR-017,Scan Product QR Code,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; device / emulator test pending
+FR-018,Search Batch by Number,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; acceptance pending
+FR-019,View Product and Batch Details,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; acceptance pending
+FR-020,View Production History,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; acceptance pending
+FR-021,View Batch QC History,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; acceptance pending
+FR-022,View Distribution Traceability,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; acceptance pending
+FR-023,View Complete Batch Traceability,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; acceptance pending
+FR-024,Handle Invalid QR Codes,Batch traceability,"QR scanning and batch search with invalid-batch rejection; product, production, QC, distribution and linked dealer history. Camera verification pending.",Source implemented; device / emulator test pending
+FR-025,Receive Stock,Inventory / Dispatch,"QR verification, receipt referencing dispatched quantity, scoped balances, controlled stock changes, excess rejection.",Source implemented; acceptance pending
+FR-026,Verify Received Batch,Inventory / Dispatch,"QR verification, receipt referencing dispatched quantity, scoped balances, controlled stock changes, excess rejection.",Source implemented; acceptance pending
+FR-027,Record Stock Quantity,Inventory / Dispatch,"QR verification, receipt referencing dispatched quantity, scoped balances, controlled stock changes, excess rejection.",Source implemented; acceptance pending
+FR-028,Update Inventory,Inventory / Dispatch,"QR verification, receipt referencing dispatched quantity, scoped balances, controlled stock changes, excess rejection.",Source implemented; acceptance pending
+FR-029,View Inventory,Inventory / Dispatch,"QR verification, receipt referencing dispatched quantity, scoped balances, controlled stock changes, excess rejection.",Source implemented; acceptance pending
+FR-030,Dispatch Products,Inventory / Dispatch,"QR verification, receipt referencing dispatched quantity, scoped balances, controlled stock changes, excess rejection.",Source implemented; acceptance pending
+FR-031,Prevent Excess Stock Dispatch,Inventory / Dispatch,"QR verification, receipt referencing dispatched quantity, scoped balances, controlled stock changes, excess rejection.",Source implemented; acceptance pending
+FR-032,Record Dealer Information,Dealers,Dealer record with participant account and distribution history.,Source implemented; acceptance pending
+FR-033,View Dealer Distribution Records,Dealers,Dealer record with participant account and distribution history.,Source implemented; acceptance pending
+FR-034,Record Product Sales,Inventory / Sales,"Dealer sales reduce stock; transaction history preserves batch, participants and date.",Source implemented; acceptance pending
+FR-035,View Stock Transaction History,Inventory / Sales,"Dealer sales reduce stock; transaction history preserves batch, participants and date.",Source implemented; acceptance pending
+FR-036,Maintain Supply-Chain History,Inventory / Sales,"Dealer sales reduce stock; transaction history preserves batch, participants and date.",Source implemented; acceptance pending
+FR-037,Register Farmer/Customer Information,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
+FR-038,Record Field Information,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
+FR-039,Select Complaint Product and Batch,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
+FR-040,Record Application Dose,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
+FR-041,Record Application Timing,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
+FR-042,Record Application Method,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
+FR-043,Enter Complaint Description,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
+FR-044,Upload Complaint Photographs,Evidence,"Photo picker, image signature and file-size checks, evidence associated securely with complaint. Optional Firebase Storage emulator untested.",Source implemented; device / emulator test pending
+FR-045,Submit Complaint,Complaints,"Validated submission, unique ID, scoped complaint retrieval and status tracking.",Source implemented; acceptance pending
+FR-046,Validate Complaint Information,Complaints,"Validated submission, unique ID, scoped complaint retrieval and status tracking.",Source implemented; acceptance pending
+FR-047,View Submitted Complaint,Complaints,"Validated submission, unique ID, scoped complaint retrieval and status tracking.",Source implemented; acceptance pending
+FR-048,Track Complaint Status,Complaints,"Validated submission, unique ID, scoped complaint retrieval and status tracking.",Source implemented; acceptance pending
+FR-049,View Complaint Evidence,Evidence,Secured evidence retrieval and photo display; device test pending.,Source implemented; device / emulator test pending
+FR-050,View Complaint Records,Complaint search,"Scoped lists, complaint ID/product/batch/location/status filters.",Source implemented; acceptance pending
+FR-051,Search and Filter Complaints,Complaint search,"Scoped lists, complaint ID/product/batch/location/status filters.",Source implemented; acceptance pending
+FR-052,Assign Complaint for Investigation,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-053,Retrieve Records for Complaint Investigation,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-054,Record Investigation Findings,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-055,Record Corrective Action,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-056,Update Complaint Status,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-057,Record Complaint Resolution,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-058,View Complaint Investigation History,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-059,Reopen Complaint,Investigation,"Assignment, linked batch trace, findings, corrective action, transition control, resolution, history and reopen reason.",Source implemented; acceptance pending
+FR-060,View Complaint Analytics Dashboard,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-061,Analyze Complaints by Product,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-062,Analyze Complaints by Batch,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-063,Analyze Complaints by Location,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-064,Analyze Complaints by Crop,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-065,Analyze Complaints by Dealer,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-066,Analyze Complaints by Season,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-067,Identify Recurring Complaint Patterns,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-068,View Field Insights,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-069,Filter Analytics Results,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-070,Generate Analytical Reports,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-071,Handle Empty Analytics Results,Analytics / Reports,"Descriptive groupings, category/date filters, recurring patterns, field insights, reports and empty state.",Source implemented; acceptance pending
+FR-072,Manage Master Data,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
+FR-073,Retrieve Stored Records,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
+FR-074,Update Existing Records,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
+FR-075,Maintain Record Creation Information,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
+FR-076,Maintain Record Update Information,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
+FR-077,Synchronize Application Data,Persistence,"SQLite persistence tested. Optional Firebase emulator driver supplied, cloud sync acceptance pending.",SQLite tested; Firebase emulator pending
+FR-078,Handle Network Connection Failure,Error handling,Client timeout/connection handling; backend non-success response and retry/error messages.,Source implemented; acceptance pending
+FR-079,Handle Data Retrieval Failure,Error handling,Client timeout/connection handling; backend non-success response and retry/error messages.,Source implemented; acceptance pending
+FR-080,Prevent Duplicate Transactions,Data integrity,"Duplicate reference checks, unique IDs, SQLite transaction consistency, saved confirmation, history and permission checks.",Source implemented; acceptance pending
+FR-081,Maintain Unique Record Identifiers,Data integrity,"Duplicate reference checks, unique IDs, SQLite transaction consistency, saved confirmation, history and permission checks.",Source implemented; acceptance pending
+FR-082,Maintain Inventory Consistency,Data integrity,"Duplicate reference checks, unique IDs, SQLite transaction consistency, saved confirmation, history and permission checks.",Source implemented; acceptance pending
+FR-083,Confirm Successful Operations,Data integrity,"Duplicate reference checks, unique IDs, SQLite transaction consistency, saved confirmation, history and permission checks.",Source implemented; acceptance pending
+FR-084,Maintain Transaction History,Data integrity,"Duplicate reference checks, unique IDs, SQLite transaction consistency, saved confirmation, history and permission checks.",Source implemented; acceptance pending
+FR-085,Restrict Unauthorized Data Operations,Data integrity,"Duplicate reference checks, unique IDs, SQLite transaction consistency, saved confirmation, history and permission checks.",Source implemented; acceptance pending

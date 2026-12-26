@@ -1,0 +1,10 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:van_vgreen/main.dart';
+void main(){
+ testWidgets('shows role-aware demo sign-in', (tester) async {
+  await tester.pumpWidget(const VGreenApp());
+  expect(find.text('Welcome back'), findsOneWidget);
+  expect(find.text('Sign in'), findsOneWidget);
+  expect(find.text('VAN-VGreen'), findsOneWidget);
+ });
+}

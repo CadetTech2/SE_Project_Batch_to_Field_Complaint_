@@ -1,0 +1,16 @@
+.dart_tool/
+build/
+.flutter-plugins*
+.packages
+backend/data/
+__pycache__/
+firebase-debug.log
+firestore-debug.log
+firebase-data/
+.idea/
+android/local.properties
+android/.gradle/
+android/captures/
+*.apk
+*.aab
+*.iml

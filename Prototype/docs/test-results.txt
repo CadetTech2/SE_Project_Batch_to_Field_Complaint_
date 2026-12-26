@@ -1,0 +1,24 @@
+Local API verification
+Date: 24 December 2026
+
+Command: python backend/test_api.py
+Result: PASS (1 end-to-end workflow test, multiple asserted API calls)
+
+Verified in the SQLite mode:
+- Login, invalid credentials, logout and inactive account rejection
+- Unauthorized product creation and complaint investigation rejection
+- Product/batch creation, duplicate batch prevention, production and QC records
+- QR payload lookup and invalid batch rejection
+- Initial stock, dispatch, receipt, sale, transaction duplicate and excess rejection
+- Destination stock scope and balanced inventory calculations
+- Complaint validation, submission and private evidence retrieval
+- Assignment, findings, corrective action, resolution, closure, reopening and history
+- Persistence of complaint and stock after backend restart
+
+Python source compilation check: PASS
+Dart delimiter-balance check: PASS (not a compilation or analysis test)
+SRS requirement matrix: 85 unique FR entries
+
+Not executed: Flutter analyze/build/widget tests, actual QR camera and image picker
+tests, optional Firebase emulator mode, load/security/compatibility acceptance tests.
+The environment does not provide the Flutter SDK.
