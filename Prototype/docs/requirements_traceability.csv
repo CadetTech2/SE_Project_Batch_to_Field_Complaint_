@@ -1,10 +1,10 @@
 ﻿SRS ID,SRS requirement title,Implementation module,Coverage note,Acceptance status
-FR-001,User Login,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
-FR-002,User Logout,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
-FR-003,Role-Based Access Control,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
-FR-004,Manage User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
-FR-005,Update User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
-FR-006,Activate or Deactivate User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; optional Firebase Auth emulator untested.",Source implemented; acceptance pending
+FR-001,User Login,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; offline local accounts.",Source implemented; acceptance pending
+FR-002,User Logout,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; offline local accounts.",Source implemented; acceptance pending
+FR-003,Role-Based Access Control,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; offline local accounts.",Source implemented; acceptance pending
+FR-004,Manage User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; offline local accounts.",Source implemented; acceptance pending
+FR-005,Update User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; offline local accounts.",Source implemented; acceptance pending
+FR-006,Activate or Deactivate User Accounts,Authentication / Administration,"Login/logout, role enforcement, account creation/update and activation; offline local accounts.",Source implemented; acceptance pending
 FR-007,Register Product,Products & batches,"Product creation, unique IDs, search/details and updates.",Source implemented; acceptance pending
 FR-008,View Product Information,Products & batches,"Product creation, unique IDs, search/details and updates.",Source implemented; acceptance pending
 FR-009,Update Product Information,Products & batches,"Product creation, unique IDs, search/details and updates.",Source implemented; acceptance pending
@@ -42,7 +42,7 @@ FR-040,Record Application Dose,Complaint registration,"Customer, matched product
 FR-041,Record Application Timing,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
 FR-042,Record Application Method,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
 FR-043,Enter Complaint Description,Complaint registration,"Customer, matched product/batch, crop, location, source, dose/unit, date, method and issue description.",Source implemented; acceptance pending
-FR-044,Upload Complaint Photographs,Evidence,"Photo picker, image signature and file-size checks, evidence associated securely with complaint. Optional Firebase Storage emulator untested.",Source implemented; device / emulator test pending
+FR-044,Upload Complaint Photographs,Evidence,"Photo picker, image signature and file-size checks, evidence associated securely with complaint. Stored as local files on the phone.",Source implemented; device / emulator test pending
 FR-045,Submit Complaint,Complaints,"Validated submission, unique ID, scoped complaint retrieval and status tracking.",Source implemented; acceptance pending
 FR-046,Validate Complaint Information,Complaints,"Validated submission, unique ID, scoped complaint retrieval and status tracking.",Source implemented; acceptance pending
 FR-047,View Submitted Complaint,Complaints,"Validated submission, unique ID, scoped complaint retrieval and status tracking.",Source implemented; acceptance pending
@@ -75,7 +75,7 @@ FR-073,Retrieve Stored Records,Data management,"Admin master data, role-scoped r
 FR-074,Update Existing Records,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
 FR-075,Maintain Record Creation Information,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
 FR-076,Maintain Record Update Information,Data management,"Admin master data, role-scoped record retrieval/update, creation/update ID and timestamp.",Source implemented; acceptance pending
-FR-077,Synchronize Application Data,Persistence,"SQLite persistence tested. Optional Firebase emulator driver supplied, cloud sync acceptance pending.",SQLite tested; Firebase emulator pending
+FR-077,Synchronize Application Data,Persistence,"Offline on-phone persistence; no cloud sync in exhibition prototype.",Offline persistence implemented; device test pending
 FR-078,Handle Network Connection Failure,Error handling,Client timeout/connection handling; backend non-success response and retry/error messages.,Source implemented; acceptance pending
 FR-079,Handle Data Retrieval Failure,Error handling,Client timeout/connection handling; backend non-success response and retry/error messages.,Source implemented; acceptance pending
 FR-080,Prevent Duplicate Transactions,Data integrity,"Duplicate reference checks, unique IDs, SQLite transaction consistency, saved confirmation, history and permission checks.",Source implemented; acceptance pending

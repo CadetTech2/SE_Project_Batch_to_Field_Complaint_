@@ -1,18 +1,25 @@
 # Architecture & Verification Notes
 
+> Updated for the fully offline exhibition prototype. The former local
+> Python/SQLite backend is removed; its logic is ported into the app.
+
 ## System boundary
 
 ```
-Flutter responsive web / Android
-       │ JSON HTTP (local development only)
-       ▼
-Local API: Authentication → Authorization → Validation → Operation services
+Flutter Android app (single phone, works in airplane mode)
        │
-       ├── Default: SQLite ACID transaction, persisted workspace + evidence BLOBs
-       └── Optional: Firebase Auth emulator + Firestore emulator + Storage emulator
+       ├── lib/api.dart  offline data layer (seed, validation, role
+       │                 checks, stock + complaint lifecycle)
+       └── App documents directory
+             ├── van_vgreen_offline/state.json   (whole workspace,
+             │                                    atomic temp+rename save)
+             └── van_vgreen_offline/evidence/    (complaint photos,
+                                                  max 5 x 3 MB)
 ```
 
-The API performs server-side controls; no Flutter widget is trusted as a permission boundary. SQLite writes are transactional. The Firebase emulator adapter is a single-process prototype of the proposed cloud architecture (not a deployed Cloud Functions backend).
+Login is local against seeded/admin-created users; passwords are salted
+PBKDF2-HMAC-SHA256 hashes. First launch seeds fictional demo data;
+"Reset demo data" restores the seed. Data exists only on that phone.
 
 ## Role permissions used in this implementation
 
@@ -29,10 +36,10 @@ The API performs server-side controls; no Flutter widget is trusted as a permiss
 | Farmer / Customer | Read | Read | No inventory, no other participants' transaction details | Own + register | No | No |
 | R&D | Read | Read | History | All + investigation | Yes | No |
 
-These specific role boundaries are implementation assumptions because the SRS describes responsibilities but does not specify every permission in a complete authorization matrix. Confirm them with the requirement provider before real deployment. The local API checks active accounts and current roles for each operation. No delete operation is exposed because the SRS emphasizes preservation of traceability and audit history.
+These specific role boundaries are implementation assumptions because the SRS describes responsibilities but does not specify every permission in a complete authorization matrix. Confirm them with the requirement provider before real deployment. The app checks active accounts and current roles for each operation on the single device. No delete operation is exposed because the SRS emphasizes preservation of traceability and audit history.
 
 ## Entities and reference relationships
-- Users: ID, name, unique email, hashed password (local), role, active status, creation/update metadata.
+- Users: ID, name, unique email, salted password hash, role, active status, creation/update metadata.
 - Products: ID, name, category, description.
 - Batches: unique ID and unique batch number, product ID, production date, production details, initial quantity.
 - Production/QC: separate record IDs with validated batch reference, chronological date, raw material and test details. Updates preserve audit fields.
@@ -41,11 +48,11 @@ These specific role boundaries are implementation assumptions because the SRS de
 - Transactions: unique reference, batch ID, type, source, destination, quantity, date, creator/timestamps. Dispatch reduces sender stock; receipt credits verified receiver and cannot exceed outstanding dispatched quantity; sale decreases dealer stock.
 - Customer: name/contact deduplicated when a complaint is submitted.
 - Complaint: unique ID, customer, batch and product IDs, field/application information, reported description, status, investigator, findings, corrective action, resolution, evidence and history.
-- Evidence: unique ID, image type/name/size/upload time, protected via linked complaint ownership/staff access. SQLite persists BLOBs; Firebase mode stores objects in Storage.
+- Evidence: unique ID, image type/name/size/upload time, stored as files in the app evidence folder (max 3 MB each). The app checks linked complaint ownership/staff access before reading.
 
 Complaint states: Submitted → Assigned or Under investigation → Under investigation → Resolved → Closed. Resolved or Closed can be reopened with a reason, after which investigation may resume. Every assignment, finding, corrective action, resolution and transition creates history. No automatic cause classification.
 
-## Local API endpoints
+## App data operations (Api.request interface, offline)
 | Method | Endpoint | Purpose |
 |---|---|---|
 | GET | /health | API health |
@@ -69,10 +76,10 @@ Send JSON and an Authorization: Bearer token on protected endpoints. Errors use 
 | NFR-006 | Local automated restart persistence check passed. |
 | NFR-007 | API returns validation/permission errors; client handles timeout and network failure; simulate real network loss and backend outage. |
 | NFR-008 | 99% production monthly availability remains a deployment measurement; local single-process server has no availability SLA. |
-| NFR-009 | Default loopback HTTP is intentionally development-only; configure HTTPS/TLS and Firebase production services before deployment. |
+| NFR-009 | Fully offline prototype; no network transport. Production deployment would need a real backend, HTTPS/TLS and server-side authorisation. |
 | NFR-010 | Responsive UI design; run usability test with ten users and validate ≥8 successful completions. |
 | NFR-011 | Android and responsive Flutter Web source supplied; verify three Android versions/devices and browsers. |
 | NFR-012 | Modular source, tests and trace matrix supplied; initialize Git and publish to the team's actual GitHub repository. |
 
 ## Verification status
-Executed: backend Python syntax checks and end-to-end local SQLite API test. Pending: Flutter dependency resolution, compilation, widget test, scanner/camera validation, actual emulator test, real-device/usability/load/security acceptance. QR scanning on camera-capable browsers may need HTTPS or localhost plus camera permissions. Cloud Functions, production Firebase credentials, and real ERP integrations are intentionally not deployed.
+Verification for the offline build is recorded in BUILD_REPORT.txt.

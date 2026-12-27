@@ -2,11 +2,6 @@
 build/
 .flutter-plugins*
 .packages
-backend/data/
-__pycache__/
-firebase-debug.log
-firestore-debug.log
-firebase-data/
 .idea/
 android/local.properties
 android/.gradle/
@@ -14,3 +9,6 @@ android/captures/
 *.apk
 *.aab
 *.iml
+
+# Allow the ready-to-install exhibition APK for direct download
+!VAN-VGreen_Offline_Prototype.apk

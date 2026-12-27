@@ -4,6 +4,7 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+
 android {
     namespace = "pk.edu.namal.vgreen.van_vgreen"
     compileSdk = flutter.compileSdkVersion

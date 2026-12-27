@@ -1,13 +1,14 @@
 name: van_vgreen
-description: Batch-to-field traceability and complaint intelligence for VAN-VGreen.
+description: Batch-to-field traceability and complaint intelligence for VAN-VGreen (fully offline exhibition prototype, no backend).
 publish_to: 'none'
 version: 1.0.0+1
 environment:
-  sdk: '>=3.5.0 <4.0.0'
+  sdk: '>=3.12.0 <4.0.0'
 dependencies:
   flutter:
     sdk: flutter
-  http: ^1.2.2
+  path_provider: ^2.1.7
+  crypto: ^3.0.8
   mobile_scanner: ^6.0.2
   qr_flutter: ^4.1.0
   image_picker: ^1.1.2
